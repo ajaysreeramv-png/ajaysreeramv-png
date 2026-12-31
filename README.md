@@ -1,39 +1,115 @@
-# Hi, I'm Ajay 👋
+<div align="center">
 
-Aspiring **Full-Stack Developer** interested in building useful, user-friendly applications and learning how frontend and backend systems work together.
+# AJAY SREERAM V.
 
-- 🌱 Exploring full-stack development, API integration, and AI-powered applications.
-- 🛠️ Enjoy turning ideas into practical web experiences.
-- 🤝 Open to learning, collaborating, and contributing to meaningful projects.
+### Aspiring Full-Stack Developer
 
-## Tech Stack
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences;React+%7C+TypeScript+%7C+Node.js;Learning+by+building+real+projects">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences;React+%7C+TypeScript+%7C+Node.js;Learning+by+building+real+projects" alt="Animated introduction: Building thoughtful web experiences; React, TypeScript, Node.js; Learning by building real projects" />
+</a>
 
-- **Frontend:** React, TypeScript, JavaScript, HTML, CSS, Flutter
-- **Backend & APIs:** Node.js, REST APIs
-- **Data & Services:** Supabase, PostgreSQL
-- **Tools:** Git, GitHub, Vite
+<p>
+  <a href="https://github.com/ajaysreeramv-png">
+    <img src="https://img.shields.io/badge/GitHub-ajaysreeramv--png-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+  <a href="mailto:ajaysreeramv@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## About Me
+
+I'm an aspiring **Full-Stack Developer** who enjoys turning ideas into practical, user-friendly applications. I'm interested in building across the stack—from responsive interfaces to APIs and data-driven features—and continuously improving through hands-on projects.
+
+- Focused on growing as a full-stack developer.
+- Interested in clean UI, reliable APIs, and useful product experiences.
+- Exploring AI-powered application development.
+- Always learning, building, and refining.
+
+## Technology
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,flutter" alt="React, TypeScript, JavaScript, HTML, CSS and Flutter" />
+
+**Backend · Data · Tools**
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,git,github,vite" alt="Node.js, Supabase, PostgreSQL, Git, GitHub and Vite" />
+
+</div>
 
 ## Featured Projects
 
-### 1. [ResumeIQ — AI ATS Resume Analyzer](https://github.com/ajaysreeramv-png/ai-ats-resume)
-A web app that compares a PDF resume with a job description and provides an ATS-style score, skill-match insights, keyword gaps, and improvement recommendations.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Live Demo](https://ai-ats-resume-ruby.vercel.app)
+### [ResumeIQ — AI ATS Resume Analyzer](https://github.com/ajaysreeramv-png/ai-ats-resume)
 
-### 2. [Personal Developer Portfolio](https://github.com/ajaysreeramv-png/portfolio)
-A responsive portfolio built with React and TypeScript to present projects, technical skills, and development work.
+A resume analysis app that compares a PDF resume with a job description and provides an ATS-style score, skill-match insights, keyword gaps, and improvement recommendations.
 
-### 3. [CineVerse — Movie Discovery Platform](https://github.com/ajaysreeramv-png/cineverse)
-A movie discovery app built with React and TypeScript, featuring TMDB-powered browsing, search, movie details, favorites, and watchlists.
+**Stack:** React · JavaScript · Vite · Tailwind CSS · PDF.js · OpenRouter
 
-[Live Demo](https://cineverse-ruby-seven.vercel.app)
+[View source](https://github.com/ajaysreeramv-png/ai-ats-resume) · [Live demo](https://ai-ats-resume-ruby.vercel.app)
 
-### 4. [Deepfake TruthLens](https://github.com/ajaysreeramv-png/deepfake)
-A hackathon team project focused on deepfake detection. **My contribution: frontend development.**
+</td>
+<td width="50%" valign="top">
 
-[Live Demo](https://deepfake-nine-iota.vercel.app)
+### [Personal Developer Portfolio](https://github.com/ajaysreeramv-png/portfolio)
 
-## Connect
+A responsive personal portfolio built to present projects, technical skills, and development work through a polished interface.
 
-- [GitHub](https://github.com/ajaysreeramv-png)
-- [LinkedIn](https://www.linkedin.com/) <!-- Replace with your profile URL when ready -->
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Framer Motion · GSAP
+
+[View source](https://github.com/ajaysreeramv-png/portfolio)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [CineVerse — Movie Discovery Platform](https://github.com/ajaysreeramv-png/cineverse)
+
+A movie discovery experience with TMDB-powered browsing, search, movie details, favorites, and watchlists.
+
+**Stack:** React · TypeScript · Vite · Tailwind CSS · TMDB API
+
+[View source](https://github.com/ajaysreeramv-png/cineverse) · [Live demo](https://cineverse-ruby-seven.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### [Deepfake TruthLens](https://github.com/ajaysreeramv-png/deepfake)
+
+A hackathon team project focused on deepfake detection. **My contribution was frontend development.**
+
+[View source](https://github.com/ajaysreeramv-png/deepfake) · [Live demo](https://deepfake-nine-iota.vercel.app)
+
+</td>
+</tr>
+</table>
+
+## Currently Growing
+
+- Full-stack application architecture
+- Backend development and REST API design
+- Database integration and authentication
+- Building accessible, responsive user interfaces
+
+---
+
+<div align="center">
+
+### Let's build something meaningful.
+
+[GitHub](https://github.com/ajaysreeramv-png) · [Email](mailto:ajaysreeramv@gmail.com)
+
+<sub>Thanks for visiting my profile.</sub>
+
+</div>
