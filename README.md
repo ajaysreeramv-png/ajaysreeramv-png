@@ -1,19 +1,20 @@
 <div align="center">
 
-# AJAY SREERAM V.
+# **HELLO, I'M AJAY** 👋
 
 ### Aspiring Full-Stack Developer
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences;React+%7C+TypeScript+%7C+Node.js;Learning+by+building+real+projects">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences;React+%7C+TypeScript+%7C+Node.js;Learning+by+building+real+projects" alt="Animated introduction: Building thoughtful web experiences; React, TypeScript, Node.js; Learning by building real projects" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+thoughtful+web+experiences;React+%7C+TypeScript+%7C+Node.js;Learning+by+building+real+projects" alt="Animated introduction" />
 
 <p>
   <a href="https://github.com/ajaysreeramv-png">
-    <img src="https://img.shields.io/badge/GitHub-ajaysreeramv--png-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ajay-sreeram-a094a9363/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ajaysreeramv@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -107,8 +108,6 @@ A hackathon team project focused on deepfake detection. **My contribution was fr
 <div align="center">
 
 ### Let's build something meaningful.
-
-[GitHub](https://github.com/ajaysreeramv-png) · [Email](mailto:ajaysreeramv@gmail.com)
 
 <sub>Thanks for visiting my profile.</sub>
 
